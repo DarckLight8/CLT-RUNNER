@@ -8,8 +8,8 @@
   "name":"obj_controller_sound",
   "overriddenProperties":[],
   "parent":{
-    "name":"Object",
-    "path":"folders/Object.yy",
+    "name":"General controllers",
+    "path":"folders/Object/General controllers.yy",
   },
   "parentObjectId":null,
   "persistent":true,
