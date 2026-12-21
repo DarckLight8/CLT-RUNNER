@@ -16,3 +16,14 @@ move = function(){
 		x = 28;
 	}
 }
+
+//função que pontua por segundo
+timer = 60;
+ponto = function(){
+	if(timer > 0){
+		timer--;
+	}else{
+		global.ponto += 10;
+		timer = 60;
+	}
+}

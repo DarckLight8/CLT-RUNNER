@@ -1,0 +1,1 @@
+draw_text(200, 16, "Score: "+string(global.ponto));
