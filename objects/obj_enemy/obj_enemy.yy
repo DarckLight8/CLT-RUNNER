@@ -9,8 +9,8 @@
   "name":"obj_enemy",
   "overriddenProperties":[],
   "parent":{
-    "name":"Object",
-    "path":"folders/Object.yy",
+    "name":"enemy",
+    "path":"folders/Object/enemy.yy",
   },
   "parentObjectId":null,
   "persistent":false,
